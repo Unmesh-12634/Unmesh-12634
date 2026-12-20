@@ -281,10 +281,6 @@ OCI Generative AI Professional
 
 <div align="center">
 
-<a href="https://github.com/Unmesh-12634">
-  <img src="https://github-readme-stats.vercel.app/api?username=Unmesh-12634&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="49%" alt="GitHub Stats"/>
-</a>
-
 <a href="https://github.com/Unmesh-12634?tab=repositories">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Unmesh-12634&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="49%" alt="Most Used Languages"/>
 </a>
