@@ -280,19 +280,6 @@ OCI Generative AI Professional
 ## 📊 GitHub Statistics
 
 
----
-
-## 🐍 Contribution Journey
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Unmesh-12634/Unmesh-12634/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation"/>
-
-</div>
-
----
-
-
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Unmesh-12634&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="49%" alt="GitHub statistics"/>
