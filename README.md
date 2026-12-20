@@ -188,6 +188,7 @@ An AI-powered desktop assistant designed to provide intelligent user interaction
 
 `Gemini` · `AI Services`
 
+
 </td>
 <td align="center" width="33%">
 
@@ -277,6 +278,20 @@ OCI Generative AI Professional
 <!-- ===================== GITHUB STATS ===================== -->
 
 ## 📊 GitHub Statistics
+
+
+---
+
+## 🐍 Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Unmesh-12634/Unmesh-12634/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation"/>
+
+</div>
+
+---
+
 
 <div align="center">
 
