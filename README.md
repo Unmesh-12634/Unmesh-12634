@@ -277,22 +277,23 @@ OCI Generative AI Professional
 
 <!-- ===================== GITHUB STATS ===================== -->
 
-## 📊 GitHub Statistics
-
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Unmesh-12634&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" width="49%" alt="GitHub statistics"/>
+<a href="https://github.com/Unmesh-12634">
+  <img src="https://github-readme-stats.vercel.app/api?username=Unmesh-12634&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="49%" alt="GitHub Stats"/>
+</a>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Unmesh-12634&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="49%" alt="Most used languages"/>
+<a href="https://github.com/Unmesh-12634?tab=repositories">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Unmesh-12634&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="49%" alt="Most Used Languages"/>
+</a>
 
-<br/><br/>
+<br/>
 
-<img src="https://streak-stats.demolab.com/?user=Unmesh-12634&theme=tokyonight&hide_border=true" width="75%" alt="GitHub contribution streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Unmesh-12634&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub activity graph"/>
+<a href="https://github.com/Unmesh-12634?tab=repositories">
+  <img src="https://img.shields.io/badge/View%20All%20Repositories-181717?style=for-the-badge&logo=github" alt="View repositories"/>
+</a>
 
 </div>
 
